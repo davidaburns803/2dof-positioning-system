@@ -80,3 +80,10 @@ vcpkg_installed/
 Testing/
 .cache/
 
+
+# vision outer loop
+vision/logs/
+vision/__pycache__/
+vision/last_calibration.json
+vision/motor_ff.json
+vision/motor_ff_sim.json
